@@ -11,5 +11,7 @@ Linear Regression, Ridge Regression, Lasso Regression, NN
 ## Unsupervied Learning
 
 ### clustering
+
+K-means
  
 ## Reinforcement Learning
