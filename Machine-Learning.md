@@ -1,6 +1,15 @@
-### Useful link 
-* [scikit](http://scikit-learn.org/stable/index.html)
-* [10 mins to pandas](https://pandas.pydata.org/pandas-docs/stable/10min.html)
+## Supervied Learning 
+ 
+### classification
+ 
+KNN, Logistic Regression, Naive Bayes, Decision Tree, SVM, NN
 
-### Install
-`pip install numpy scipy matplotlib scikit-learn pandas pillow`
+### regression
+
+Linear Regression, Ridge Regression, Lasso Regression, NN
+ 
+## Unsupervied Learning
+
+### clustering
+ 
+## Reinforcement Learning
