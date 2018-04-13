@@ -12,6 +12,10 @@ Linear Regression, Ridge Regression, Lasso Regression, NN
 
 ### clustering
 
-K-means
- 
+K-means, Agglomerative clustering, Dendrogram, DBSCAN
+
+### dimesionality reduction
+
+PCA, t-SNE
+
 ## Reinforcement Learning
